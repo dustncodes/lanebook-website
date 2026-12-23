@@ -25,7 +25,8 @@ const documentTitle = page ? `${title} | LaneBook` : title;
     <title>{documentTitle}</title>
     <meta name="description" content={description} />
     {!publishable && <meta name="robots" content="noindex, nofollow" />}
-    <link rel="icon" href={asset('images/icon.webp')} type="image/webp" />
+    <link rel="icon" href={asset('images/icon-32.png')} type="image/png" sizes="32x32" />
+    <link rel="icon" href={asset('images/icon.svg')} type="image/svg+xml" sizes="any" />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="en-US" href={new URL(link('en', page), Astro.site)} />
     <link rel="alternate" hreflang="de" href={new URL(link('de', page), Astro.site)} />
@@ -41,7 +42,7 @@ const documentTitle = page ? `${title} | LaneBook` : title;
     <header class="top">
       <div class="shell top-inner">
         <a class="brand" href={link(language)} aria-label={de ? 'LaneBook Startseite' : 'LaneBook home'}>
-          <img src={asset('images/icon.webp')} alt="" width="34" height="34" /> LaneBook
+          <img src={asset('images/icon.svg')} alt="" width="34" height="34" /> LaneBook
         </a>
         <nav class="header-nav" aria-label={de ? 'Hauptnavigation' : 'Main navigation'}>
           <a href={link(language, 'support')} aria-current={page === 'support' ? 'page' : undefined}>
@@ -57,7 +58,7 @@ const documentTitle = page ? `${title} | LaneBook` : title;
     <footer class="footer">
       <div class="shell footer-inner">
         <a class="brand" href={link(language)}>
-          <img src={asset('images/icon.webp')} alt="" width="30" height="30" /> LaneBook
+          <img src={asset('images/icon.svg')} alt="" width="30" height="30" /> LaneBook
         </a>
         <nav aria-label={de ? 'Fußnavigation' : 'Footer navigation'}>
           {(['support', 'privacy', 'terms', 'imprint'] as const).map(item => (
