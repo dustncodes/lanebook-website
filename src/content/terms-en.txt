@@ -8,7 +8,7 @@ You can try the demo and log one game of your own for free. History, import, ana
 
 Annual subscription
 
-The annual subscription provides Pro access for each paid one-year period. It renews automatically every year unless canceled before renewal. There is no free subscription trial. Use Manage subscription in LaneBook Settings or your Apple Account subscriptions to manage or cancel it. After cancellation, access continues through the paid period. Buying the one-time unlock or deleting LaneBook leaves any existing subscription active.
+The annual subscription provides Pro access for each paid one-year period. It renews automatically every year unless canceled before renewal. There is no free subscription trial. Apple may charge for renewal during the final 24 hours before the next billing period starts. To avoid renewal, we recommend canceling before that 24-hour window begins. Your statutory cancellation rights remain in effect. Use Manage subscription in LaneBook Settings or your Apple Account subscriptions to manage or cancel it. After cancellation, access continues through the paid period. Buying the one-time unlock or deleting LaneBook leaves any existing subscription active.
 
 One-time purchase
 
@@ -32,4 +32,6 @@ Payments, restoration, and liability
 
 Apple processes purchases. LaneBook uses RevenueCat with the App Store to load offers and verify or restore access. These functions can be affected by service interruptions. Restore eligible purchases from LaneBook Settings using the Apple Account you bought with. Contact Apple for App Store billing or refund requests. You can also contact LaneBook about access or an issue with the app.
 
-Liability and remedies follow applicable law. These terms preserve claims for data loss, incorrect results, interruptions, and other defects to the extent provided by law. They do not limit liability for intent, gross negligence, injury to life, body, or health, or any other liability that cannot lawfully be limited.
+Where German law applies, the operator is liable for damages caused by ordinary negligence in breaching an essential contractual obligation, up to the loss that was foreseeable at the time of contracting and is typical for this type of contract. An essential contractual obligation is one whose performance is necessary for the contract to be carried out properly and on which you can ordinarily rely. The operator is not liable for damages caused by an ordinarily negligent breach of any other obligation.
+
+This limitation does not apply to intent, gross negligence, death or personal injury, fraudulent concealment of a defect, a guarantee that has been given, or other mandatory liability, such as under German product liability law or Article 82 GDPR. Mandatory consumer rights and remedies for digital products remain in effect. This provision concerns claims against the LaneBook operator. The Apple Standard EULA continues to govern the app license. In all other cases, liability is governed by applicable law.
