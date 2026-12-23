@@ -1,0 +1,65 @@
+---
+import Layout from './Layout.astro';
+import { link, publication, publishable, type Language } from '../content/site';
+import privacyEn from '../content/privacy-en.txt?raw';
+import privacyDe from '../content/privacy-de.txt?raw';
+import termsEn from '../content/terms-en.txt?raw';
+import termsDe from '../content/terms-de.txt?raw';
+
+const { language, page } = Astro.props as {
+  language: Language;
+  page: 'privacy' | 'terms' | 'imprint';
+};
+const de = language === 'de';
+const title = {
+  privacy: de ? 'Datenschutzhinweise' : 'Privacy notice',
+  terms: de ? 'Nutzungs- und Kaufbedingungen' : 'Terms of use and purchase',
+  imprint: de ? 'Impressum' : 'Legal notice',
+}[page];
+const body = {
+  privacy: de ? privacyDe : privacyEn,
+  terms: de ? termsDe : termsEn,
+  imprint: '',
+}[page].trim();
+const operator = publication.operator;
+const email = page === 'privacy' ? operator?.privacyEmail : operator?.supportEmail;
+const eula = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
+const githubPrivacy = 'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement';
+const applePrivacy = de ? 'https://www.apple.com/legal/privacy/data/de/app-store/' : 'https://www.apple.com/legal/privacy/data/en/app-store/';
+const applePrivacyTools = 'https://privacy.apple.com/';
+const revenueCatDpa = 'https://www.revenuecat.com/dpa';
+const authority = 'https://www.lda.bayern.de/de/beschwerde.html';
+const date = publication.effectiveDate && new Intl.DateTimeFormat(de ? 'de-DE' : 'en-US', {
+  dateStyle: 'long', timeZone: 'UTC',
+}).format(new Date(publication.effectiveDate));
+---
+<Layout language={language} page={page} title={title} description={de ? `${title} für LaneBook für iPhone.` : `${title} for LaneBook on iPhone.`}>
+  <article class="document">
+    <h1>{title}</h1>
+    {!publishable && <p class="notice">{de ? 'Fassung zur Freigabe.' : 'Version for approval.'}</p>}
+    {date && page !== 'imprint' && <p class="lead">{de ? 'Stand ' : 'Effective ' }<time datetime={publication.effectiveDate}>{date}</time></p>}
+    {operator && <section>
+      <h2>{page === 'privacy' ? (de ? 'Verantwortlicher und Kontakt' : 'Controller and contact') : (de ? 'Anbieter' : 'Operator')}</h2>
+      <p>{operator.name}<br />{operator.address.map(line => <>{!de && line === 'Deutschland' ? 'Germany' : line}<br /></>)}
+        {email && <a href={'mailto:' + email}>{email}</a>}
+        {page === 'imprint' && operator.phone && <><br /><a href={'tel:' + operator.phone.replace(/[^+\d]/g, '')}>{operator.phone}</a></>}
+      </p>
+      {page === 'imprint' && operator.disclosures?.[language]?.map(line => <p>{line}</p>)}
+    </section>}
+    {body.split('\n\n').filter(Boolean).map(block => block.endsWith('.') ? <p>{block}</p> : <h2>{block}</h2>)}
+    {page === 'terms' && <p>
+      <a href={eula}>{de ? 'Apple-Standard-EULA' : 'Apple Standard EULA'}</a>
+      {' · '}<a href={link(language, 'support')}>{de ? 'LaneBook-Support' : 'LaneBook support'}</a>
+    </p>}
+    {page === 'privacy' && <p>
+      <a href={applePrivacy}>{de ? 'Datenschutz im App Store' : 'App Store privacy'}</a>
+      {' · '}<a href={applePrivacyTools}>{de ? 'Apples Datenschutzwerkzeuge' : 'Apple privacy tools'}</a>
+      {' · '}<a href="https://www.revenuecat.com/privacy/">{de ? 'Datenschutz bei RevenueCat' : 'RevenueCat privacy'}</a>
+      {' · '}<a href={revenueCatDpa}>{de ? 'RevenueCat-Auftragsverarbeitung' : 'RevenueCat data processing addendum'}</a>
+      {' · '}<a href="https://firebase.google.com/support/privacy">{de ? 'Datenschutz bei Firebase' : 'Firebase privacy'}</a>
+      {' · '}<a href={githubPrivacy}>{de ? 'Datenschutz bei GitHub' : 'GitHub privacy'}</a>
+      {' · '}<a href="https://proton.me/mail/privacy-policy">{de ? 'Datenschutz bei Proton Mail' : 'Proton Mail privacy'}</a>
+      {' · '}<a href={authority}>BayLDA</a>
+    </p>}
+  </article>
+</Layout>

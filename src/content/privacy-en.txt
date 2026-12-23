@@ -1,0 +1,47 @@
+Bowling records on your device
+
+LaneBook stores records and preferences on your iPhone so you can log, edit, and analyze games. Depending on what you enter or import, these include dates, scores, rolls, pin layouts, sessions, leagues, competitions, practice drills, bowling centers, lanes, equipment, and notes. You don’t need a LaneBook account. LaneBook keeps this information on your device and does not send it to us, Apple’s purchase service, RevenueCat, or Google Analytics.
+
+Your records stay in LaneBook until you remove them, replace them with a backup, or remove the app and its data. LaneBook keeps a local marker for a deleted PinPal game with source identifiers, the date, and the score if available, so it can recognize the game in a later import. Deleting all bowling records clears these markers and resets your scoring preferences. Language, onboarding, free game usage, purchase status, and analytics choice are stored separately. Local deletion does not remove any separate backups or purchase records held by Apple or RevenueCat.
+
+Where the GDPR applies, we rely on Article 6(1)(b) to the extent personal data processing is necessary to provide the app functions you request. In Germany, storing or accessing information on your device that is strictly necessary for those requested functions is covered by section 25(2)(2) TDDDG.
+
+Files and backups
+
+LaneBook reads the supported PinPal, CSV, and JSON files you select on your device. A JSON backup includes bowling records, scoring preferences, and any import markers. Restoring it replaces those records and preferences. Purchases and your analytics choice are stored separately. CSV exports can contain detailed game information.
+
+Exports are unencrypted. Anyone who can access a copy can read it. You decide where to store it and when to delete it. Your chosen storage service and any iOS device backup can handle copies under their own privacy terms. LaneBook attempts to remove temporary exports and temporary PinPal copies after use. A copy can remain if the process is interrupted.
+
+App Store and purchase access
+
+Apple manages your Apple Account, App Store payments, and billing, and explains how it uses those data in its App Store privacy notice. We receive no payment card details. LaneBook uses the App Store and RevenueCat, Inc. (United States) to load offers, verify a purchase, and enable or restore access. Those services can connect when offers load and may connect on opening or returning to LaneBook if a purchase is active or pending. They operate independently of optional Firebase analytics.
+
+RevenueCat generates a random identifier for this LaneBook installation. It processes purchase and product details such as transaction identifiers, subscription periods, renewals, refunds, and billing issues. It also processes technical information about the app, device, and connection, including the IP address, last connection, and country based on storefront or IP. LaneBook supplies no account name, email address, advertising identifier, or bowling records to RevenueCat. Restoring a purchase can associate past transactions with the installation. RevenueCat also provides purchase and revenue reports.
+
+Where the GDPR applies, our legal basis is Article 6(1)(b) for data needed to show requested offers, fulfill the purchase, and verify or restore access. For evaluating sales, renewals, and refunds in RevenueCat's reports, we rely on Article 6(1)(f) and our interest in understanding and administering the paid offering. In Germany, section 25(2)(2) TDDDG applies to the access or storage on the device strictly needed for the purchase and access functions you request. The reports use the purchase service’s existing records.
+
+We retain purchase information to the extent needed to verify, administer, and restore purchases or handle purchase issues. If a legal record-keeping obligation applies, we retain the required records under Article 6(1)(c) GDPR for the applicable period. Purchase access, including access from a one-time purchase, can be restored after reinstalling. Deleting the app does not cancel an Apple subscription or remove Apple’s purchase records. Apple explains its own retention in its privacy notices.
+
+RevenueCat’s standard terms incorporate its data processing addendum. Under the addendum, RevenueCat acts as a processor for customer personal data. For restricted transfers, the addendum provides for the EU standard contractual clauses and, where applicable, the UK addendum. The published retention terms cover processing for the term of the service agreement and deletion from live systems and backups after it ends, subject to statutory retention. You can obtain a copy of the relevant safeguards through our privacy contact.
+
+Optional usage analytics
+
+Google Analytics for Firebase is disabled in this release. LaneBook does not initialize Firebase for analytics or send usage or purchase events to Google Analytics in this release. If we enable usage analytics in a future release, we will provide an updated notice before asking for separate, voluntary consent. You will be able to decline or withdraw consent in Settings → Usage analytics without changing your features or purchase terms. Withdrawal applies going forward.
+
+Support and privacy requests
+
+When you contact us, we use your contact details and the information you provide to respond and handle the request. Please leave out game archives, payment details, and sensitive information. Where the GDPR applies, we use Article 6(1)(b) for purchase or app support necessary to fulfill the contract and Article 6(1)(f) for general inquiries, based on our interest in answering them. We handle requests to exercise statutory privacy rights under Article 6(1)(c).
+
+Support and privacy email is handled through Proton Mail, a service of Proton AG (Switzerland). The European Commission recognizes Switzerland as providing an adequate level of data protection.
+
+We erase support correspondence once the request is resolved and we no longer need it. We may retain relevant records for longer where a law requires this or where they are needed for a specific legal claim.
+
+Website hosting
+
+GitHub Pages serves the LaneBook website. A visit sends technical request information to GitHub, including your IP address. GitHub says it logs and stores the address for security. LaneBook does not use any of its own visitor logs, web analytics, advertising scripts, or cookies on this site. Our interest is to make the website available and protect it from abuse. Where applicable, our legal basis is Article 6(1)(f) GDPR. GitHub explains its own processing and retention in its privacy statement, including processing in the United States and its certification under the EU–U.S. Data Privacy Framework and the UK Extension.
+
+Your rights
+
+Contact the operator above to exercise your privacy rights. Where applicable, you can request access, correction, erasure, restriction, or a portable copy of your data. You can object to processing based on legitimate interests for reasons relating to your particular situation. You can withdraw consent at any time with effect for the future. If you have a question about records Apple holds for your Apple Account, you can also use Apple’s privacy tools.
+
+You can complain to your local data protection authority. The authority for this operator is the Bavarian Data Protection Authority (BayLDA). We do not make decisions about you based solely on automated processing that produce legal or similarly significant effects.

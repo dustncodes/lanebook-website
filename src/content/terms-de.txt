@@ -1,0 +1,35 @@
+Geltungsbereich und Lizenz
+
+LaneBook ist ein Bowling-Tagebuch für persönliche Aufzeichnungen auf dem iPhone. Für die App-Lizenz gilt Apples Standard-EULA. Für die Nutzung des App Store und die Abrechnung durch Apple gelten auch die Bedingungen von Apple. Deine zwingenden Verbraucherrechte bleiben unberührt. Dazu gehören insbesondere Rechte zur Bereitstellung, Vertragsmäßigkeit, Aktualisierung, zum Widerruf sowie Ansprüche und Rechtsbehelfe bei Mängeln.
+
+Kostenlose Funktionen und LaneBook Pro
+
+Du kannst die Demo ausprobieren und ein eigenes Spiel gratis erfassen. Verlauf, Import, Auswertung, Trainingstipps, Korrekturen, Sicherung, Wiederherstellung und Export sind ohne Pro verfügbar. Beide Pro-Optionen schalten unbegrenzte manuelle Spieleingabe frei. Apple zeigt dir vor dem Kauf den aktuellen Preis in deiner Währung an.
+
+Jahresabo
+
+Das Jahresabo schaltet Pro für den jeweils bezahlten Jahreszeitraum frei. Es verlängert sich jedes Jahr automatisch, wenn du es nicht vor der Verlängerung kündigst. Es gibt keinen kostenlosen Abo-Testzeitraum. Über „Abo verwalten“ in den LaneBook-Einstellungen oder in den Abos deines Apple Accounts kannst du es verwalten und kündigen. Nach der Kündigung bleibt der Zugang bis zum Ende des bezahlten Zeitraums bestehen. Ein bestehendes Abo läuft weiter, wenn du die einmalige Freischaltung kaufst oder LaneBook löschst.
+
+Einmalige Freischaltung
+
+Der nicht verbrauchbare In-App-Kauf schaltet die Pro-Spieleingabe in LaneBook mit einer Zahlung ohne Folgebuchung frei. Mit dem Kauf ist keine gesonderte Zusage künftiger Funktionen, der Kompatibilität mit künftigen iOS-Versionen oder Geräten oder einer zeitlich unbegrenzten Bereitstellung, Wartung oder Unterstützung verbunden. Vertraglich und gesetzlich geschuldete Leistungen bleiben davon unberührt.
+
+Kompatibilität, Aktualisierungen und Verfügbarkeit
+
+Die aktuelle App benötigt ein kompatibles iPhone mit iOS 17 oder neuer. Prüfe vor dem Kauf die Kompatibilitätsangaben im App Store. Wir stellen erforderliche Aktualisierungen einschließlich Sicherheitsupdates für den gesetzlich maßgeblichen Zeitraum bereit und informieren dich darüber. Bei dauerhafter Bereitstellung umfasst dies, soweit gesetzlich erforderlich, den vereinbarten Bereitstellungszeitraum. Bei einmaliger Bereitstellung richtet sich die gesetzliche Dauer nach Art und Zweck des digitalen Produkts und den Umständen des Kaufs. Funktionserweiterungen und Kompatibilitätsanpassungen über den vertraglich oder gesetzlich geschuldeten Umfang hinaus sind freiwillig.
+
+LaneBook kann für Neukunden aus dem Angebot genommen werden. Wenn der Vertrieb oder der Support endet, können Download und Neuinstallation entfallen. Gerätewechsel, iOS-Änderungen und die Verfügbarkeit der Kaufprüfung können die Nutzung einer installierten Kopie beeinflussen. Bei Änderungen des vertraglich geschuldeten Zugangs oder Funktionsumfangs gelten die gesetzlichen Vorgaben zu Information, weiterer Bereitstellung, Vertragsbeendigung, Erstattung und sonstigen Rechtsbehelfen. Den Support erreichst du über die Supportseite. Gesetzlich geschuldete Unterstützung bleibt bestehen.
+
+Spielbestand, Sicherungen und PinPal
+
+Dein Spielverlauf liegt auf dem Gerät. Bei Verlust, Defekt, Löschen der App oder Gerätewechsel kann der Zugriff auf lokale Daten verloren gehen. Bewahre eine aktuelle JSON-Sicherung an einem privaten Ort außerhalb der App auf. Eine Wiederherstellung ersetzt den aktuellen lokalen Spielbestand und die Spielvorgaben. Kaufrechte werden separat wiederhergestellt. LaneBook importiert unterstützte PinPal-Sicherungen. Ob künftige PinPal-Formate lesbar sind, hängt vom jeweiligen Format und der verwendeten LaneBook-Version ab.
+
+Statistik und Training
+
+LaneBook berechnet inoffizielle Ergebnisse und Statistiken aus den erfassten oder importierten Daten. Fehlende oder fehlerhafte Angaben können die Auswertung beeinflussen. Die Trainingstipps beruhen auf deinen erfassten Versuchen und dienen der persönlichen Übung. Prüfe Ergebnisse, bevor du sie für offizielle Spielwertungen oder Ligaaufzeichnungen verwendest.
+
+Zahlung, Wiederherstellung und Haftung
+
+Apple wickelt Käufe ab. LaneBook nutzt für Angebote, die Kaufprüfung und die Wiederherstellung den App Store und RevenueCat. Störungen dieser Dienste können diese Funktionen beeinträchtigen. Stelle berechtigte Käufe in den LaneBook-Einstellungen mit dem Apple Account wieder her, den du beim Kauf verwendet hast. Bei Fragen zur Abrechnung oder Erstattung im App Store hilft Apple. Mit Fragen zur Freischaltung oder Problemen mit der App kannst du dich auch an LaneBook wenden.
+
+Für Haftung und Ansprüche gilt das anwendbare Recht. Ansprüche bei Datenverlust, fehlerhaften Auswertungen, Unterbrechungen und sonstigen Mängeln bleiben nach Maßgabe der gesetzlichen Vorschriften bestehen. Die Haftung für Vorsatz, grobe Fahrlässigkeit, Verletzungen von Leben, Körper oder Gesundheit und sonstige zwingende Haftung bleibt unbeschränkt.

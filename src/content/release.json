@@ -1,0 +1,24 @@
+{
+  "operator": {
+    "name": "Dustin Eversmann",
+    "address": [
+      "Claviusstr. 25",
+      "96047 Bamberg",
+      "Deutschland"
+    ],
+    "supportEmail": "d.eversmann@proton.me",
+    "privacyEmail": "d.eversmann@proton.me",
+    "phone": "+49 175 4241132",
+    "disclosures": {
+      "de": [
+        "Umsatzsteuer-Identifikationsnummer DE317955454"
+      ],
+      "en": [
+        "VAT identification number DE317955454"
+      ]
+    }
+  },
+  "effectiveDate": "2026-12-23",
+  "privacyApproved": true,
+  "appStoreUrl": null
+}

@@ -1,0 +1,72 @@
+---
+import { asset, labels, link, publishable, type Language, type Page } from '../content/site';
+import '../styles/site.css';
+
+interface Props {
+  language: Language;
+  page: Page;
+  title: string;
+  description: string;
+}
+
+const { language, page, title, description } = Astro.props;
+const de = language === 'de';
+const other = de ? 'en' : 'de';
+const localized = labels[language];
+const canonical = new URL(link(language, page), Astro.site);
+const documentTitle = page ? `${title} | LaneBook` : title;
+---
+<!doctype html>
+<html lang={de ? 'de' : 'en-US'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102f2e" />
+    <title>{documentTitle}</title>
+    <meta name="description" content={description} />
+    {!publishable && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="icon" href={asset('images/icon.webp')} type="image/webp" />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en-US" href={new URL(link('en', page), Astro.site)} />
+    <link rel="alternate" hreflang="de" href={new URL(link('de', page), Astro.site)} />
+    <link rel="alternate" hreflang="x-default" href={new URL(link('en', page), Astro.site)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={documentTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={de ? 'de_DE' : 'en_US'} />
+  </head>
+  <body>
+    <a class="skip" href="#main">{de ? 'Zum Inhalt' : 'Skip to content'}</a>
+    <header class="top">
+      <div class="shell top-inner">
+        <a class="brand" href={link(language)} aria-label={de ? 'LaneBook Startseite' : 'LaneBook home'}>
+          <img src={asset('images/icon.webp')} alt="" width="34" height="34" /> LaneBook
+        </a>
+        <nav class="header-nav" aria-label={de ? 'Hauptnavigation' : 'Main navigation'}>
+          <a href={link(language, 'support')} aria-current={page === 'support' ? 'page' : undefined}>
+            {localized.support}
+          </a>
+          <a class="language" href={link(other, page)} lang={de ? 'en-US' : 'de'} hreflang={de ? 'en-US' : 'de'}>
+            {de ? 'English' : 'Deutsch'}
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="footer">
+      <div class="shell footer-inner">
+        <a class="brand" href={link(language)}>
+          <img src={asset('images/icon.webp')} alt="" width="30" height="30" /> LaneBook
+        </a>
+        <nav aria-label={de ? 'Fußnavigation' : 'Footer navigation'}>
+          {(['support', 'privacy', 'terms', 'imprint'] as const).map(item => (
+            <a href={link(language, item)} aria-current={item === page ? 'page' : undefined}>
+              {localized[item]}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

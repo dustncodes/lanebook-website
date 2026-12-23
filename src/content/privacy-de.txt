@@ -1,0 +1,47 @@
+Bowlingdaten auf deinem Gerät
+
+LaneBook speichert deine Spiele und Einstellungen auf deinem iPhone, damit du Spiele erfassen, bearbeiten und auswerten kannst. Dazu gehören je nach Eingabe oder Import Datum, Ergebnisse, Würfe, Pinbilder, Einheiten, Ligen, Wettbewerbe, Trainingsübungen, Bowlingcenter, Bahnen, Ausrüstung und Notizen. Du brauchst kein LaneBook-Konto. Die App hält diese Daten auf dem Gerät und sendet sie weder an uns noch an Apples Kaufdienst, RevenueCat oder Google Analytics.
+
+Deine Spiele bleiben in LaneBook, bis du sie löschst, aus einer Sicherung ersetzt oder die App samt ihren Daten entfernst. Wenn du ein PinPal-Spiel löschst, speichert LaneBook lokal seine Herkunftskennungen, sein Datum und gegebenenfalls seinen Spielstand, um es bei einem weiteren Import wiederzuerkennen. Das Löschen aller Bowlingdaten entfernt auch diese Markierungen und setzt deine Spielvorgaben zurück. Sprache, Einführungsstatus, Nutzung des Gratisspiels, Kaufstatus und Analyseentscheidung werden separat gespeichert. Eine lokale Löschung entfernt weder separate Sicherungen noch Kaufdaten bei Apple oder RevenueCat.
+
+Soweit die DSGVO gilt, ist Art. 6 Abs. 1 lit. b DSGVO die Grundlage, soweit die Verarbeitung zur Bereitstellung der von dir angeforderten App-Funktionen erforderlich ist. Für das hierzu unbedingt erforderliche Speichern oder Auslesen auf deinem Gerät gilt in Deutschland § 25 Abs. 2 Nr. 2 TDDDG.
+
+Dateien und Sicherungen
+
+LaneBook liest unterstützte PinPal-, CSV- und JSON-Dateien, die du auf dem Gerät auswählst. Eine JSON-Sicherung enthält Bowlingdaten, Spielvorgaben und gegebenenfalls Importmarkierungen. Beim Wiederherstellen ersetzt sie diesen Bestand. Kaufrechte und deine Analyseentscheidung werden separat gespeichert. Ein CSV-Export kann detaillierte Spieldaten enthalten.
+
+Exporte sind unverschlüsselt und für Personen lesbar, die Zugriff auf die Datei haben. Du entscheidest, wo du sie speicherst und wann du sie löschst. Gewählte Speicherdienste und iOS-Gerätesicherungen können Kopien nach ihren eigenen Datenschutzregeln verarbeiten. LaneBook versucht, temporäre Exporte und temporäre PinPal-Kopien nach Verwendung zu löschen. Bei einer Unterbrechung kann eine Kopie zurückbleiben.
+
+App Store und Kaufzugang
+
+Apple verwaltet deinen Apple Account, die Zahlungen im App Store und die Abrechnung. Wie Apple diese Daten verarbeitet, steht in Apples App-Store-Datenschutzhinweisen. Wir erhalten keine Zahlungskartendaten. LaneBook verwendet den App Store und RevenueCat, Inc. (USA), um Angebote zu laden, Käufe zu prüfen und den Zugang freizuschalten oder wiederherzustellen. Verbindungen können beim Laden der Angebote entstehen sowie beim Öffnen der App oder bei der Rückkehr in die App, wenn ein Kauf aktiv oder ausstehend ist. Diese Dienste arbeiten unabhängig von der optionalen Firebase-Analyse.
+
+RevenueCat erzeugt eine zufällige Kennung für diese LaneBook-Installation. Der Dienst verarbeitet Kauf- und Produktdaten wie Transaktionskennungen, Laufzeiten, Verlängerungen, Erstattungen und Zahlungsprobleme. Dazu kommen technische App-, Geräte- und Verbindungsdaten, einschließlich IP-Adresse, letztem Verbindungszeitpunkt und Land anhand des App Store oder der IP-Adresse. LaneBook übermittelt RevenueCat weder Kontonamen noch E-Mail-Adressen, Werbekennungen oder Bowlingdaten. Bei der Wiederherstellung können frühere Käufe erneut der Installation zugeordnet werden. RevenueCat stellt auch Berichte zu Käufen und Umsatz bereit.
+
+Soweit die DSGVO gilt, stützen wir das Laden angeforderter Angebote, die Kaufabwicklung sowie die Prüfung und Wiederherstellung des Zugangs auf Art. 6 Abs. 1 lit. b DSGVO, soweit die Verarbeitung dafür erforderlich ist. Für die Auswertung von Verkäufen, Verlängerungen und Erstattungen anhand der RevenueCat-Berichte gilt Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse besteht darin, das kostenpflichtige Angebot zu beurteilen und zu verwalten. In Deutschland gilt § 25 Abs. 2 Nr. 2 TDDDG für den zur angeforderten Kauf- und Zugangsfunktion unbedingt erforderlichen Zugriff auf das Endgerät. Die Berichte beruhen auf den vorhandenen Daten des Kaufdienstes.
+
+Wir speichern Kaufdaten, soweit sie zur Prüfung, Verwaltung und Wiederherstellung von Käufen oder zur Bearbeitung von Kaufproblemen nötig sind. Besteht eine gesetzliche Aufbewahrungspflicht, speichern wir die erforderlichen Nachweise nach Art. 6 Abs. 1 lit. c DSGVO für die jeweils vorgeschriebene Dauer. Kaufzugang kann auch nach einer Neuinstallation wiederhergestellt werden, einschließlich der einmaligen Freischaltung. Das Löschen der App beendet kein Apple-Abonnement und löscht keine von Apple geführten Kaufdaten. Apple erläutert seine eigene Aufbewahrung in seinen Datenschutzhinweisen.
+
+RevenueCats Standardbedingungen beziehen den Auftragsverarbeitungsvertrag ein. Nach diesem Vertrag verarbeitet RevenueCat personenbezogene Kundendaten als Auftragsverarbeiter. Für beschränkte Drittlandübermittlungen sieht der Vertrag die EU-Standardvertragsklauseln und, soweit anwendbar, den britischen Zusatz vor. Die veröffentlichten Aufbewahrungsregeln sehen eine Verarbeitung während der Vertragslaufzeit und danach die Löschung aus Produktivsystemen und Sicherungen vor, vorbehaltlich gesetzlicher Aufbewahrungspflichten. Eine Kopie der einschlägigen Garantien kannst du bei unserem Datenschutzkontakt anfragen.
+
+Freiwillige Nutzungsanalyse
+
+Google Analytics for Firebase ist in dieser Version deaktiviert. LaneBook initialisiert Firebase für die Analyse in dieser Version nicht und sendet keine Nutzungs- oder Kaufereignisse an Google Analytics. Wenn wir die Nutzungsanalyse in einer späteren Version aktivieren, informieren wir dich vorab und holen deine gesonderte freiwillige Einwilligung ein. Du kannst dann ablehnen oder deine Entscheidung unter Einstellungen → Nutzungsanalyse widerrufen. Funktionen und Kaufbedingungen bleiben gleich. Ein Widerruf wirkt für die Zukunft.
+
+Support und Datenschutzanfragen
+
+Wenn du uns kontaktierst, verarbeiten wir deine Kontaktdaten und die mitgeteilten Angaben, um deine Anfrage zu beantworten und zu bearbeiten. Bitte sende keine Spielarchive, Zahlungsdaten oder sensiblen Angaben. Soweit die DSGVO gilt, stützen wir notwendigen Vertrags- und Produktsupport auf Art. 6 Abs. 1 lit. b DSGVO. Bei allgemeinen Anfragen ist unser Interesse an der Beantwortung die Grundlage nach Art. 6 Abs. 1 lit. f DSGVO. Anfragen zur Ausübung gesetzlicher Datenschutzrechte bearbeiten wir nach Art. 6 Abs. 1 lit. c DSGVO.
+
+Für E-Mails an den Support und den Datenschutzkontakt verwenden wir Proton Mail, einen Dienst der Proton AG (Schweiz). Die Europäische Kommission erkennt das Datenschutzniveau der Schweiz als angemessen an.
+
+Wir löschen die Korrespondenz, sobald die Anfrage erledigt ist und wir die Daten dafür nicht mehr benötigen. Wir bewahren relevante Daten länger auf, wenn das Gesetz dies verlangt oder wir sie für konkrete Rechtsansprüche benötigen.
+
+Website-Hosting
+
+Diese Website wird über GitHub Pages ausgeliefert. Beim Aufruf erhält GitHub technische Anfragedaten einschließlich deiner IP-Adresse. GitHub gibt an, die Adresse zu Sicherheitszwecken zu protokollieren und zu speichern. LaneBook verwendet auf dieser Website keine eigenen Zugriffsprotokolle, Webanalyse, Werbeskripte oder Cookies. Unser berechtigtes Interesse besteht darin, die Website bereitzustellen und vor Missbrauch zu schützen. Soweit anwendbar, stützen wir dies auf Art. 6 Abs. 1 lit. f DSGVO. GitHubs Datenschutzerklärung erläutert die eigene Verarbeitung und Aufbewahrung, einschließlich Verarbeitung in den USA und GitHubs Zertifizierung nach dem EU-US Data Privacy Framework sowie dessen britischer Erweiterung.
+
+Deine Rechte
+
+Zur Ausübung deiner Datenschutzrechte kannst du dich an den oben genannten Betreiber wenden. Je nach anwendbarem Recht kannst du Auskunft, Berichtigung, Löschung und Einschränkung verlangen oder dir deine Daten in einem übertragbaren Format bereitstellen lassen. Einer auf berechtigte Interessen gestützten Verarbeitung kannst du aus Gründen deiner besonderen Situation widersprechen. Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Für Daten, die Apple zu deinem Apple Account führt, kannst du auch Apples Datenschutzwerkzeuge nutzen.
+
+Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere an deinem Wohn- oder Arbeitsort. Für diesen Betreiber ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA) zuständig. Wir treffen keine ausschließlich automatisierten Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung für dich.
