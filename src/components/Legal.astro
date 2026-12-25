@@ -33,7 +33,7 @@ const date = publication.effectiveDate && new Intl.DateTimeFormat(de ? 'de-DE' :
   dateStyle: 'long', timeZone: 'UTC',
 }).format(new Date(publication.effectiveDate));
 ---
-<Layout language={language} page={page} title={title} description={de ? `${title} für LaneBook für iPhone.` : `${title} for LaneBook on iPhone.`}>
+<Layout language={language} page={page} title={title} description={de ? `${title} für LanePad für iPhone.` : `${title} for LanePad on iPhone.`}>
   <article class="document">
     <h1>{title}</h1>
     {!publishable && <p class="notice">{de ? 'Fassung zur Freigabe.' : 'Version for approval.'}</p>}
@@ -49,7 +49,7 @@ const date = publication.effectiveDate && new Intl.DateTimeFormat(de ? 'de-DE' :
     {body.split('\n\n').filter(Boolean).map(block => block.endsWith('.') ? <p>{block}</p> : <h2>{block}</h2>)}
     {page === 'terms' && <p>
       <a href={eula}>{de ? 'Apple-Standard-EULA' : 'Apple Standard EULA'}</a>
-      {' · '}<a href={link(language, 'support')}>{de ? 'LaneBook-Support' : 'LaneBook support'}</a>
+      {' · '}<a href={link(language, 'support')}>{de ? 'LanePad-Support' : 'LanePad support'}</a>
     </p>}
     {page === 'privacy' && <p>
       <a href={applePrivacy}>{de ? 'Datenschutz im App Store' : 'App Store privacy'}</a>

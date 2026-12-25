@@ -14,7 +14,7 @@ const de = language === 'de';
 const other = de ? 'en' : 'de';
 const localized = labels[language];
 const canonical = new URL(link(language, page), Astro.site);
-const documentTitle = page ? `${title} | LaneBook` : title;
+const documentTitle = page ? `${title} | LanePad` : title;
 ---
 <!doctype html>
 <html lang={de ? 'de' : 'en-US'}>
@@ -41,8 +41,8 @@ const documentTitle = page ? `${title} | LaneBook` : title;
     <a class="skip" href="#main">{de ? 'Zum Inhalt' : 'Skip to content'}</a>
     <header class="top">
       <div class="shell top-inner">
-        <a class="brand" href={link(language)} aria-label={de ? 'LaneBook Startseite' : 'LaneBook home'}>
-          <img src={asset('images/icon.svg')} alt="" width="34" height="34" /> LaneBook
+        <a class="brand" href={link(language)} aria-label={de ? 'LanePad Startseite' : 'LanePad home'}>
+          <img src={asset('images/icon.svg')} alt="" width="34" height="34" /> LanePad
         </a>
         <nav class="header-nav" aria-label={de ? 'Hauptnavigation' : 'Main navigation'}>
           <a href={link(language, 'support')} aria-current={page === 'support' ? 'page' : undefined}>
@@ -58,7 +58,7 @@ const documentTitle = page ? `${title} | LaneBook` : title;
     <footer class="footer">
       <div class="shell footer-inner">
         <a class="brand" href={link(language)}>
-          <img src={asset('images/icon.svg')} alt="" width="30" height="30" /> LaneBook
+          <img src={asset('images/icon.svg')} alt="" width="30" height="30" /> LanePad
         </a>
         <nav aria-label={de ? 'Fußnavigation' : 'Footer navigation'}>
           {(['support', 'privacy', 'terms', 'imprint'] as const).map(item => (

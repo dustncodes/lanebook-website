@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 
 const origin = process.env.SITE_ORIGIN || 'https://dustncodes.github.io';
-const base = process.env.SITE_BASE ?? '/lanebook-website';
+const base = process.env.SITE_BASE ?? '/lanepad-website';
 
 if (process.env.REQUIRE_RELEASE_APPROVAL === 'true') {
   const { operator, effectiveDate, privacyApproved } = JSON.parse(

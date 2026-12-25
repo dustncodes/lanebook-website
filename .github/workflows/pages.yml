@@ -1,4 +1,4 @@
-name: Deploy LaneBook to GitHub Pages
+name: Deploy LanePad to GitHub Pages
 
 on:
   push:
@@ -50,10 +50,17 @@ jobs:
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
+          test "${PAGE_URL%/}" = 'https://dustncodes.github.io/lanepad-website'
           for prefix in "" de/; do
             for path in "" support/ privacy/ terms/ imprint/; do
+              url="${PAGE_URL%/}/$prefix$path"
               curl --fail --silent --show-error --location \
                 --max-time 10 --retry 5 --retry-all-errors --retry-delay 3 \
-                "${PAGE_URL%/}/$prefix$path" --output /dev/null || exit 1
+                "$url" --output page.html
+              grep -Fq "rel=\"canonical\" href=\"$url\"" page.html
+              grep -Fq 'LanePad' page.html
             done
           done
+          curl --fail --silent --show-error --max-time 10 \
+            "${PAGE_URL%/}/sitemap.xml" --output sitemap.xml
+          test "$(grep -c '<loc>https://dustncodes.github.io/lanepad-website/' sitemap.xml)" -eq 10

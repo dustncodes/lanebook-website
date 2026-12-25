@@ -1,37 +1,37 @@
 Scope and license
 
-LaneBook is an iPhone scorebook for personal tenpin bowling records. The Apple Standard EULA applies to the app license. Apple’s terms also govern your use of the App Store and Apple’s billing. Your mandatory consumer rights under applicable law remain in effect, including rights concerning supply, conformity, updates, cancellation, and remedies.
+LanePad is an iPhone scorebook for personal tenpin bowling records. The Apple Standard EULA applies to the app license. Apple’s terms also govern your use of the App Store and Apple’s billing. Your mandatory consumer rights under applicable law remain in effect, including rights concerning supply, conformity, updates, cancellation, and remedies.
 
-Free features and LaneBook Pro
+Free features and LanePad Pro
 
 You can try the demo and log one game of your own for free. History, import, analysis, practice suggestions, corrections, backup, restore, and export are available without Pro. Both Pro options unlock unlimited manual game logging. Apple shows the current price in your currency before you confirm the purchase.
 
 Annual subscription
 
-The annual subscription provides Pro access for each paid one-year period. It renews automatically every year unless canceled before renewal. There is no free subscription trial. Apple may charge for renewal during the final 24 hours before the next billing period starts. To avoid renewal, we recommend canceling before that 24-hour window begins. Your statutory cancellation rights remain in effect. Use Manage subscription in LaneBook Settings or your Apple Account subscriptions to manage or cancel it. After cancellation, access continues through the paid period. Buying the one-time unlock or deleting LaneBook leaves any existing subscription active.
+The annual subscription provides Pro access for each paid one-year period. It renews automatically every year unless canceled before renewal. There is no free subscription trial. Apple may charge for renewal during the final 24 hours before the next billing period starts. To avoid renewal, we recommend canceling before that 24-hour window begins. Your statutory cancellation rights remain in effect. Use Manage subscription in LanePad Settings or your Apple Account subscriptions to manage or cancel it. After cancellation, access continues through the paid period. Buying the one-time unlock or deleting LanePad leaves any existing subscription active.
 
 One-time purchase
 
-A non-consumable in-app purchase unlocks Pro game logging with a single payment and no recurring charge. It is an unlock for LaneBook. It carries no separate promise of future features, compatibility with future iOS versions or devices, or perpetual distribution, maintenance, or support. The obligations owed under your purchase and applicable law continue to apply.
+A non-consumable in-app purchase unlocks Pro game logging with a single payment and no recurring charge. It is an unlock for LanePad. It carries no separate promise of future features, compatibility with future iOS versions or devices, or perpetual distribution, maintenance, or support. The obligations owed under your purchase and applicable law continue to apply.
 
 Compatibility, updates, and availability
 
 The current app requires a compatible iPhone with iOS 17 or later. Check the compatibility information in the App Store before buying. We provide and notify you of legally required updates, including security updates, for the applicable period. For ongoing supply, that includes the agreed supply period where required by law. For one-time supply, the legally required period depends on the type and purpose of the digital product and the circumstances of the purchase. Feature additions and compatibility work beyond the agreed or legally required scope are voluntary.
 
-LaneBook may cease to be offered to new customers. If distribution ends or support is discontinued, downloads and reinstalls may become unavailable, and a previously installed copy may be affected by device changes, iOS changes, or the availability of purchase verification. Where a change affects contracted access or functionality, applicable requirements regarding notice, continued supply, termination, refunds, and other remedies apply. Support is available through the support page. Any legally required support remains due.
+LanePad may cease to be offered to new customers. If distribution ends or support is discontinued, downloads and reinstalls may become unavailable, and a previously installed copy may be affected by device changes, iOS changes, or the availability of purchase verification. Where a change affects contracted access or functionality, applicable requirements regarding notice, continued supply, termination, refunds, and other remedies apply. Support is available through the support page. Any legally required support remains due.
 
 Records, exports, and PinPal
 
-Your bowling history is stored on the device. Loss, failure, removal of the app, or replacement of the device can affect access to local records. Keep a current JSON backup in a private location outside the app. Restoring a backup replaces the current local records and scoring settings. Purchase restoration is a separate step. LaneBook imports supported PinPal backups. Compatibility with future PinPal formats depends on the format and the version of LaneBook you use.
+Your bowling history is stored on the device. Loss, failure, removal of the app, or replacement of the device can affect access to local records. Keep a current JSON backup in a private location outside the app. Restoring a backup replaces the current local records and scoring settings. Purchase restoration is a separate step. LanePad imports supported PinPal backups. Compatibility with future PinPal formats depends on the format and the version of LanePad you use.
 
 Statistics and training
 
-LaneBook calculates unofficial scores and statistics from the details you enter or import. Missing or incorrect data can affect the results. Training suggestions draw on your recorded attempts and are for personal practice. Check results before using them for official scoring or league records.
+LanePad calculates unofficial scores and statistics from the details you enter or import. Missing or incorrect data can affect the results. Training suggestions draw on your recorded attempts and are for personal practice. Check results before using them for official scoring or league records.
 
 Payments, restoration, and liability
 
-Apple processes purchases. LaneBook uses RevenueCat with the App Store to load offers and verify or restore access. These functions can be affected by service interruptions. Restore eligible purchases from LaneBook Settings using the Apple Account you bought with. Contact Apple for App Store billing or refund requests. You can also contact LaneBook about access or an issue with the app.
+Apple processes purchases. LanePad uses RevenueCat with the App Store to load offers and verify or restore access. These functions can be affected by service interruptions. Restore eligible purchases from LanePad Settings using the Apple Account you bought with. Contact Apple for App Store billing or refund requests. You can also contact LanePad about access or an issue with the app.
 
 Where German law applies, the operator is liable for damages caused by ordinary negligence in breaching an essential contractual obligation, up to the loss that was foreseeable at the time of contracting and is typical for this type of contract. An essential contractual obligation is one whose performance is necessary for the contract to be carried out properly and on which you can ordinarily rely. The operator is not liable for damages caused by an ordinarily negligent breach of any other obligation.
 
-This limitation does not apply to intent, gross negligence, death or personal injury, fraudulent concealment of a defect, a guarantee that has been given, or other mandatory liability, such as under German product liability law or Article 82 GDPR. Mandatory consumer rights and remedies for digital products remain in effect. This provision concerns claims against the LaneBook operator. The Apple Standard EULA continues to govern the app license. In all other cases, liability is governed by applicable law.
+This limitation does not apply to intent, gross negligence, death or personal injury, fraudulent concealment of a defect, a guarantee that has been given, or other mandatory liability, such as under German product liability law or Article 82 GDPR. Mandatory consumer rights and remedies for digital products remain in effect. This provision concerns claims against the LanePad operator. The Apple Standard EULA continues to govern the app license. In all other cases, liability is governed by applicable law.
